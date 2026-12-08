@@ -1,4 +1,4 @@
-
+ghcr.io/ecmwf/eccodes:2.33.0
 rancher/rancher-agent:v2.10.12
 
 rancher/rancher:v2.7.18
